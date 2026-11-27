@@ -2,6 +2,8 @@
 
 ## Interactive Streamlit app
 
+**[Open the live Denoising Lab](https://gnr607-denoising-lab.streamlit.app/)** — no installation required.
+
 Upload an 8-bit image or try a satellite/photograph sample. Choose a window and k,
 then compare KNN and mean filtering at 5%, 10% and 20% uniform-noise standard
 deviation. The same window and k are used at every level. Results include full
