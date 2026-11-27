@@ -1,5 +1,26 @@
 # GNR 607: uniform-noise removal using KNN and averaging
 
+## Interactive Streamlit app
+
+Upload an 8-bit image or try a satellite/photograph sample. Choose a window and k,
+then compare KNN and mean filtering at 5%, 10% and 20% uniform-noise standard
+deviation. The same window and k are used at every level. Results include full
+images, enlarged crops, MSE and a downloadable ZIP. Direct filtering of an
+already-noisy image is also supported, without inventing a clean-reference MSE.
+
+Run locally with `python -m pip install -r requirements.txt`, then double-click
+`Start_Denoising_UI.bat` (Windows), or run `streamlit run streamlit_app.py`.
+
+For browser-only sharing, deploy this repository on Streamlit Community Cloud:
+repository `Ayush20990/gnr607-image-denoising`, branch `main`, entrypoint
+`streamlit_app.py`. Dependencies and theme settings are included. Hosted uploads
+are processed in server session memory; this app does not save uploads to disk.
+Images are resized to the selected maximum side before processing; MSE compares
+against that resized reference. This demonstration accepts ordinary 8-bit images,
+not high-bit-depth calibrated satellite rasters.
+
+Validation: `python -m unittest discover -v`.
+
 ## New presentation and experiment variants
 
 The repository now includes two additional, independently reproducible experiments.
